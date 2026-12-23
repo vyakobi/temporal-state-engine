@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="620" viewBox="0 0 640 620" role="img" aria-labelledby="title description">
+  <title id="title">Дві ревізії після виправлення дати</title>
+  <desc id="description">Спочатку прострочення починається в день 1, а позначка перевірки діє з дня 6 до дня 10. Після виправлення прострочення починається в день 3, позначка діє з дня 8 до дня 10. На сьомий день у першій ревізії договір позначено, у другій ще ні. Обидві ревізії збережено.</desc>
+  <style>
+    .surface { fill: #ffffff; stroke: #cbd5e1; }
+    .ink { fill: #172b4d; }
+    .muted { fill: #475569; }
+    .axis { stroke: #64748b; }
+    .focus { fill: #fff3d6; }
+    .day { stroke: #b48109; }
+    .first { fill: #2563eb; }
+    .second { fill: #0d9488; }
+    .edge { fill: #ffffff; }
+    .note { fill: #eef2f7; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #0f172a; stroke: #475569; }
+      .ink { fill: #f1f5f9; }
+      .muted { fill: #cbd5e1; }
+      .axis { stroke: #94a3b8; }
+      .focus { fill: #392b13; }
+      .day { stroke: #fbbf24; }
+      .first { fill: #60a5fa; }
+      .second { fill: #2dd4bf; }
+      .edge { fill: #0f172a; }
+      .note { fill: #1e293b; }
+    }
+  </style>
+  <rect class="surface" x="1" y="1" width="638" height="618" rx="18"/>
+  <g font-family="Segoe UI, sans-serif" font-size="22">
+    <text class="ink" x="32" y="46" font-size="28" font-weight="700">Одна історія. Дві збережені ревізії.</text>
+    <text class="muted" x="32" y="80">Умовне правило — п’ять днів прострочення.</text>
+    <rect class="focus" x="313" y="170" width="46" height="103" rx="8"/>
+    <rect class="focus" x="313" y="388" width="46" height="103" rx="8"/>
+    <path class="day" d="M336 176v93 M336 394v93" stroke-width="2" stroke-dasharray="5 6"/>
+    <text class="ink" x="32" y="126" font-size="25" font-weight="700">Ревізія 1</text>
+    <text class="muted" x="32" y="160">Початок — день 1. Перевірка — з дня 6.</text>
+    <line class="axis" x1="60" y1="234" x2="566" y2="234" stroke-width="2"/>
+    <g class="axis" stroke-width="2">
+      <path d="M60 228v12 M152 228v12 M290 228v12 M336 228v12 M382 228v12 M474 228v12 M566 228v12"/>
+    </g>
+    <rect class="first" x="290" y="196" width="184" height="34" rx="3"/>
+    <circle class="first" cx="290" cy="213" r="6"/>
+    <circle class="edge" cx="474" cy="213" r="6" stroke="#2563eb" stroke-width="3"/>
+    <circle class="first" cx="60" cy="234" r="5"/>
+    <text class="ink" x="380" y="187" text-anchor="middle" font-weight="600">[6, 10)</text>
+    <g class="muted" text-anchor="middle">
+      <text x="60" y="263">1</text><text x="152" y="263">3</text>
+      <text x="290" y="263">6</text><text x="336" y="263" font-weight="700">7</text>
+      <text x="382" y="263">8</text><text x="474" y="263">10</text>
+      <text x="566" y="263">12</text>
+    </g>
+    <text class="ink" x="32" y="300" font-weight="600">На сьомий день — позначено.</text>
+
+    <text class="ink" x="32" y="344" font-size="25" font-weight="700">Ревізія 2 · після виправлення</text>
+    <text class="muted" x="32" y="378">Початок — день 3. Перевірка — з дня 8.</text>
+    <line class="axis" x1="60" y1="452" x2="566" y2="452" stroke-width="2"/>
+    <path class="axis" d="M60 446v12 M152 446v12 M290 446v12 M336 446v12 M382 446v12 M474 446v12 M566 446v12" stroke-width="2"/>
+    <rect class="second" x="382" y="414" width="92" height="34" rx="3"/>
+    <circle class="second" cx="382" cy="431" r="6"/>
+    <circle class="edge" cx="474" cy="431" r="6" stroke="#0d9488" stroke-width="3"/>
+    <circle class="second" cx="152" cy="452" r="5"/>
+    <text class="ink" x="428" y="405" text-anchor="middle" font-weight="600">[8, 10)</text>
+    <g class="muted" text-anchor="middle">
+      <text x="60" y="481">1</text><text x="152" y="481">3</text>
+      <text x="290" y="481">6</text><text x="336" y="481" font-weight="700">7</text>
+      <text x="382" y="481">8</text><text x="474" y="481">10</text>
+      <text x="566" y="481">12</text>
+    </g>
+    <text class="ink" x="32" y="516" font-weight="600">На сьомий день — ще не позначено.</text>
+    <rect class="note" x="24" y="538" width="592" height="58" rx="10"/>
+    <text class="ink" x="40" y="563" font-size="21">Обидві ревізії доступні для запитів.</text>
+    <text class="muted" x="40" y="590" font-size="20">Числа на шкалах — дні. День 10 не включено.</text>
+  </g>
+</svg>

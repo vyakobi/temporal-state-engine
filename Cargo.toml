@@ -1,0 +1,3 @@
+[workspace]
+members = ["engine", "sqlite", "python"]
+resolver = "3"

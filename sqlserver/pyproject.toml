@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "temporal-state-engine-sqlserver"
+version = "0.1.0"
+description = "Імпорт подій і знімків із SQL Server та запис результатів за ревізіями"
+authors = [{ name = "Vadym Yakobi" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["temporal-state-engine==0.1.0", "pymssql>=2.3,<3"]
+
+[tool.setuptools]
+py-modules = ["tse_sqlserver"]

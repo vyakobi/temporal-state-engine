@@ -1,0 +1,37 @@
+[build-system]
+requires = ["maturin>=1.16,<2"]
+build-backend = "maturin"
+
+[project]
+name = "temporal-state-engine"
+version = "0.1.0"
+description = "Відтворення станів за часом дії подій та ревізіями історії"
+authors = [{ name = "Vadym Yakobi" }]
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE", "THIRD_PARTY.txt"]
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+arrow = ["pyarrow>=16"]
+
+[tool.maturin]
+manifest-path = "python/Cargo.toml"
+include = [
+    { path = "docs/reference.md", format = "sdist" },
+    { path = "docs/assets/revisions.svg", format = "sdist" },
+    { path = "examples/correction.py", format = "sdist" },
+    { path = "tests/*.py", format = "sdist" },
+    { path = "benchmarks/*", format = "sdist" },
+    { path = "sqlserver/LICENSE", format = "sdist" },
+    { path = "sqlserver/NOTICE", format = "sdist" },
+    { path = "sqlserver/README.md", format = "sdist" },
+    { path = "sqlserver/pyproject.toml", format = "sdist" },
+    { path = "sqlserver/tse_sqlserver.py", format = "sdist" },
+    { path = "sqlserver/tests/test_adapter.py", format = "sdist" },
+]
+
+[tool.maturin.sbom]
+# Автоматичний перелік Rust містить локальні шляхи збирання.
+# Версії залежностей збережено в Cargo.lock, ліцензії — у THIRD_PARTY.txt.
+rust = false

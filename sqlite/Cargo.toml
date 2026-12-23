@@ -1,0 +1,15 @@
+[package]
+name = "temporal-state-engine-sqlite"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0"
+authors = ["Vadym Yakobi"]
+description = "Зберігання історії станів і читання опублікованих ревізій у SQLite"
+
+[dependencies]
+temporal-state-engine = { version = "0.1.0", path = "../engine" }
+rusqlite = { version = "0.44", features = ["bundled", "fallible_uint"] }
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
